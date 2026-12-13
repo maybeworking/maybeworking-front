@@ -1,6 +1,6 @@
 # maybeworking.fyi
 
-Personal site for [maybeworking.fyi](https://maybeworking.fyi). Built with a Nausicaä / Sea of Corruption pixel art aesthetic — each page has its own biome theme (toxic jungle, mossy field, ruins).
+Personal site for [maybeworking.fyi](https://maybeworking.fyi).
 
 ## Stack
 
@@ -8,7 +8,6 @@ Personal site for [maybeworking.fyi](https://maybeworking.fyi). Built with a Nau
 - [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) — pixel headings
 - [Lora](https://fonts.google.com/specimen/Lora) — body serif
 - Hosted on [Cloudflare Pages](https://pages.cloudflare.com)
-- Domain via [Porkbun](https://porkbun.com)
 
 ## Structure
 
