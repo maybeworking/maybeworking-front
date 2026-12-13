@@ -1,0 +1,494 @@
+/* ─── Palette ─────────────────────────────────────────────── */
+:root {
+  --bg:         #1a1a2e;
+  --surface:    #2d2b3d;
+  --surface2:   #3a3650;
+  --text:       #e8e0d0;
+  --text-muted: #a89f8c;
+  --teal:       #7ecac3;
+  --purple:     #9b7fa6;
+  --green:      #4a6741;
+  --green-pale: #b5c9a1;
+  --amber:      #c4a882;
+  --glow:       rgba(126, 202, 195, 0.15);
+
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-body:  'Lora', Georgia, serif;
+}
+
+/* ─── Reset ───────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ─── Base ────────────────────────────────────────────────── */
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.75;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ─── Scanline overlay ────────────────────────────────────── */
+.scanlines {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(0, 0, 0, 0.08) 2px,
+    rgba(0, 0, 0, 0.08) 4px
+  );
+}
+
+/* ─── Spore divider ───────────────────────────────────────── */
+.spore-divider {
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--surface2) 10%,
+    var(--green) 30%,
+    var(--green-pale) 50%,
+    var(--green) 70%,
+    var(--surface2) 90%,
+    transparent
+  );
+  margin: 0.5rem 0;
+  opacity: 0.5;
+  position: relative;
+}
+
+.spore-divider::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(181, 201, 161, 0.15) 50%,
+    transparent
+  );
+  filter: blur(4px);
+}
+
+/* ─── Header ──────────────────────────────────────────────── */
+.site-header {
+  padding: 1.5rem 2rem 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: baseline;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.site-title {
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  color: var(--teal);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 12px var(--teal);
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  transition: color 0.2s;
+}
+
+.site-nav a:hover {
+  color: var(--teal);
+  text-shadow: 0 0 8px var(--teal);
+}
+
+/* ─── Main ────────────────────────────────────────────────── */
+.site-main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3rem 2rem 4rem;
+}
+
+/* ─── Footer ──────────────────────────────────────────────── */
+.site-footer {
+  padding: 0 2rem 2rem;
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.75rem;
+}
+
+.footer-text a {
+  color: var(--purple);
+  text-decoration: none;
+}
+
+.footer-text a:hover { color: var(--teal); }
+
+/* ─── Typography ──────────────────────────────────────────── */
+h1 {
+  font-family: var(--font-pixel);
+  font-size: 0.85rem;
+  color: var(--teal);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 16px var(--teal);
+  letter-spacing: 0.05em;
+}
+
+h2 {
+  font-family: var(--font-pixel);
+  font-size: 0.6rem;
+  color: var(--purple);
+  margin: 2rem 0 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+h3 {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  color: var(--amber);
+  margin: 1.5rem 0 0.5rem;
+}
+
+p { margin-bottom: 1rem; }
+
+a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover { color: var(--green-pale); }
+
+/* ─── Hero block ──────────────────────────────────────────── */
+.hero {
+  border: 1px solid var(--surface2);
+  background: var(--surface);
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, var(--glow), transparent 70%);
+  pointer-events: none;
+}
+
+.hero-label {
+  font-family: var(--font-pixel);
+  font-size: 0.45rem;
+  color: var(--purple);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero-title {
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+  font-family: var(--font-body);
+  text-shadow: none;
+  font-family: var(--font-body);
+}
+
+.hero-sub {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* ─── Card grid ───────────────────────────────────────────── */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--surface2);
+  padding: 1.25rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  border-color: var(--teal);
+  box-shadow: 0 0 12px var(--glow);
+  color: var(--text);
+}
+
+.card-label {
+  font-family: var(--font-pixel);
+  font-size: 0.45rem;
+  color: var(--teal);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.card-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+
+/* ─── Decay divider ───────────────────────────────────────── */
+.decay-row {
+  font-family: monospace;
+  font-size: 0.75rem;
+  text-align: center;
+  margin: 2rem 0;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  user-select: none;
+}
+
+.decay-row .crack {
+  color: var(--surface2);
+}
+
+.decay-row .moss {
+  color: var(--green-pale);
+  text-shadow: 0 0 6px rgba(181, 201, 161, 0.4);
+}
+
+.decay-row .stone {
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+/* ─── Page nav (TOC style) ────────────────────────────────── */
+.page-nav {
+  display: flex;
+  flex-direction: column;
+  margin: 1.5rem 0 0;
+  border-top: 1px solid var(--surface2);
+}
+
+.nav-entry {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--surface2);
+  text-decoration: none;
+  color: var(--text);
+  transition: background 0.15s;
+}
+
+.nav-entry:hover { color: var(--text); }
+.nav-entry:hover .nav-title { color: var(--teal); text-shadow: 0 0 8px var(--teal); }
+.nav-entry:hover .nav-num   { color: var(--teal); }
+
+.nav-num {
+  font-family: var(--font-pixel);
+  font-size: 0.4rem;
+  color: var(--text-muted);
+  min-width: 1.75rem;
+  letter-spacing: 0.05em;
+  transition: color 0.15s;
+}
+
+.nav-title {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  color: var(--purple);
+  min-width: 7rem;
+  letter-spacing: 0.05em;
+  transition: color 0.15s, text-shadow 0.15s;
+}
+
+.nav-dots {
+  flex: 1;
+  border-bottom: 1px dotted var(--surface2);
+  position: relative;
+  top: -0.3em;
+  min-width: 1rem;
+}
+
+.nav-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+  text-align: right;
+}
+
+/* ─── Now / About prose ───────────────────────────────────── */
+.prose h1 { margin-bottom: 2rem; }
+.prose p { color: var(--text); }
+.prose ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+.prose ul li::before {
+  content: '▸ ';
+  color: var(--teal);
+  font-family: var(--font-pixel);
+  font-size: 0.6rem;
+}
+
+/* ─── Biome environment panels ────────────────────────────── */
+
+/*
+  Environment panels sit in the left and right margins beside the content
+  column — editorial style, anchored to the page not the viewport.
+  Right panel is the same SVG mirrored with scaleX(-1).
+  Hidden below 960px where there is no margin room.
+*/
+
+.site-main {
+  position: relative;
+  overflow: visible;
+}
+
+/* Hide old single sprite — no longer used */
+.biome-art { display: none; }
+
+.site-main::before,
+.site-main::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 80px;
+  height: 480px;
+  background-repeat: no-repeat;
+  background-size: 80px 480px;
+  background-position: top center;
+  opacity: 0.6;
+  pointer-events: none;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Left panel */
+.site-main::before { right: calc(100% + 1.5rem); }
+
+/* Right panel — mirrored */
+.site-main::after  {
+  left: calc(100% + 1.5rem);
+  transform: scaleX(-1);
+}
+
+.biome-toxic .site-main::before,
+.biome-toxic .site-main::after  { background-image: url('/img/env-toxic.svg'); }
+
+.biome-mossy .site-main::before,
+.biome-mossy .site-main::after  { background-image: url('/img/env-mossy.svg'); }
+
+.biome-ruins .site-main::before,
+.biome-ruins .site-main::after  { background-image: url('/img/env-ruins.svg'); }
+
+@media (max-width: 960px) {
+  .site-main::before,
+  .site-main::after { display: none; }
+}
+
+/* ─── Biomes ──────────────────────────────────────────────── */
+
+/* default: toxic jungle (dark cave) — already defined in :root */
+
+/* mossy field — open air, earth and lichen, warm daylight filtered through spores */
+.biome-mossy {
+  --bg:         #141a10;
+  --surface:    #1e2b18;
+  --surface2:   #2e3f26;
+  --text:       #dde8cc;
+  --text-muted: #8fa882;
+  --teal:       #a8c97a;
+  --purple:     #c4b87a;
+  --green:      #5a7a3a;
+  --green-pale: #c8dba0;
+  --amber:      #d4b86a;
+  --glow:       rgba(168, 201, 122, 0.15);
+}
+
+.biome-mossy .spore-divider {
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--surface2) 10%,
+    var(--green) 35%,
+    var(--green-pale) 50%,
+    var(--green) 65%,
+    var(--surface2) 90%,
+    transparent
+  );
+}
+
+.biome-mossy .decay-row .crack { color: var(--green); }
+.biome-mossy .decay-row .moss  { color: var(--green-pale); text-shadow: 0 0 6px rgba(200, 219, 160, 0.5); }
+.biome-mossy .decay-row .stone { color: var(--amber); }
+
+/* ruins — collapsed stone, cold grey, moss forcing through cracks, silence */
+.biome-ruins {
+  --bg:         #131318;
+  --surface:    #1e1e26;
+  --surface2:   #2a2a36;
+  --text:       #d0cec8;
+  --text-muted: #7a7a8a;
+  --teal:       #7a9e8a;
+  --purple:     #7a7a9e;
+  --green:      #4a6650;
+  --green-pale: #9ab8a0;
+  --amber:      #a89070;
+  --glow:       rgba(122, 158, 138, 0.12);
+}
+
+.biome-ruins .spore-divider {
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--surface2) 10%,
+    var(--purple) 35%,
+    var(--green-pale) 50%,
+    var(--purple) 65%,
+    var(--surface2) 90%,
+    transparent
+  );
+}
+
+.biome-ruins .decay-row .crack { color: var(--purple); }
+.biome-ruins .decay-row .moss  { color: var(--green-pale); text-shadow: 0 0 6px rgba(154, 184, 160, 0.4); }
+.biome-ruins .decay-row .stone { color: var(--text-muted); }
+
+/* ─── Responsive ──────────────────────────────────────────── */
+@media (max-width: 540px) {
+  .card-grid { grid-template-columns: 1fr; }
+  h1 { font-size: 0.65rem; }
+  .hero { padding: 1.25rem; }
+}

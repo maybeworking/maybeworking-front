@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 480" width="80" height="480" shape-rendering="crispEdges">
+  <!-- Soil right edge -->
+  <rect x="64" y="0"   width="8"  height="480" fill="#2e3f26"/>
+  <rect x="72" y="0"   width="8"  height="480" fill="#1e2b18"/>
+
+  <!-- Sky fade top -->
+  <rect x="0"  y="0"   width="64" height="8"   fill="#1a2a14" opacity="0.6"/>
+
+  <!-- Tall reed / stem 1 (col 1, x=8) -->
+  <rect x="8"  y="80"  width="4"  height="296" fill="#4a6741"/>
+  <rect x="4"  y="96"  width="8"  height="4"   fill="#5a7a3a"/>
+  <!-- Blade left -->
+  <rect x="0"  y="112" width="8"  height="4"   fill="#b5c9a1"/>
+  <!-- Blade right -->
+  <rect x="12" y="152" width="12" height="4"   fill="#a8c97a"/>
+  <!-- Tip -->
+  <rect x="8"  y="80"  width="4"  height="8"   fill="#c8dba0"/>
+
+  <!-- Tall reed / stem 2 (col 4, x=32) -->
+  <rect x="32" y="48"  width="4"  height="328" fill="#4a6741"/>
+  <!-- Blades -->
+  <rect x="20" y="72"  width="12" height="4"   fill="#b5c9a1"/>
+  <rect x="36" y="104" width="16" height="4"   fill="#a8c97a"/>
+  <rect x="20" y="136" width="12" height="4"   fill="#b5c9a1"/>
+  <rect x="36" y="168" width="10" height="4"   fill="#a8c97a"/>
+  <!-- Tip -->
+  <rect x="32" y="48"  width="4"  height="8"   fill="#c8dba0"/>
+  <!-- Seed head -->
+  <rect x="28" y="40"  width="12" height="8"   fill="#c8dba0"/>
+  <rect x="30" y="32"  width="8"  height="8"   fill="#d4b86a"/>
+
+  <!-- Shorter stem 3 (col 6, x=48) -->
+  <rect x="48" y="160" width="4"  height="216" fill="#5a7a3a"/>
+  <!-- Blades -->
+  <rect x="36" y="184" width="12" height="4"   fill="#b5c9a1"/>
+  <rect x="52" y="216" width="10" height="4"   fill="#a8c97a"/>
+  <!-- Tip -->
+  <rect x="46" y="156" width="8"  height="8"   fill="#c8dba0"/>
+
+  <!-- Tiny stem 4 (col 2, x=16) -->
+  <rect x="16" y="240" width="4"  height="136" fill="#4a6741"/>
+  <rect x="8"  y="256" width="8"  height="4"   fill="#b5c9a1"/>
+  <rect x="20" y="280" width="8"  height="4"   fill="#a8c97a"/>
+
+  <!-- Wildflower (col 3, x=24) -->
+  <rect x="22" y="200" width="4"  height="4"   fill="#d4b86a"/>
+  <rect x="18" y="196" width="4"  height="4"   fill="#c8dba0"/>
+  <rect x="26" y="196" width="4"  height="4"   fill="#c8dba0"/>
+  <rect x="22" y="192" width="4"  height="4"   fill="#c8dba0"/>
+  <rect x="22" y="204" width="4"  height="80"  fill="#5a7a3a"/>
+
+  <!-- Wildflower 2 (col 7, x=56) -->
+  <rect x="54" y="288" width="4"  height="4"   fill="#9b7fa6"/>
+  <rect x="50" y="284" width="4"  height="4"   fill="#b5c9a1"/>
+  <rect x="58" y="284" width="4"  height="4"   fill="#b5c9a1"/>
+  <rect x="54" y="280" width="4"  height="4"   fill="#c8dba0"/>
+  <rect x="54" y="292" width="4"  height="84"  fill="#5a7a3a"/>
+
+  <!-- Ground grass band -->
+  <rect x="0"  y="368" width="80" height="8"   fill="#c8dba0"/>
+  <rect x="0"  y="376" width="80" height="8"   fill="#b5c9a1"/>
+  <rect x="0"  y="384" width="80" height="8"   fill="#a8c97a"/>
+  <rect x="0"  y="392" width="80" height="8"   fill="#5a7a3a"/>
+  <!-- Soil layers -->
+  <rect x="0"  y="400" width="80" height="8"   fill="#2e3f26"/>
+  <rect x="0"  y="408" width="80" height="8"   fill="#2e3f26"/>
+  <rect x="0"  y="416" width="80" height="8"   fill="#24301e"/>
+  <rect x="0"  y="424" width="80" height="8"   fill="#1e2b18"/>
+  <!-- Roots -->
+  <rect x="8"  y="408" width="4"  height="24"  fill="#1a2010"/>
+  <rect x="20" y="416" width="4"  height="24"  fill="#1a2010"/>
+  <rect x="36" y="408" width="4"  height="32"  fill="#1a2010"/>
+  <rect x="52" y="416" width="4"  height="24"  fill="#1a2010"/>
+  <rect x="4"  y="416" width="4"  height="8"   fill="#1a2010"/>
+  <rect x="40" y="424" width="4"  height="16"  fill="#1a2010"/>
+  <!-- Deep soil -->
+  <rect x="0"  y="432" width="80" height="48"  fill="#141a10"/>
+</svg>

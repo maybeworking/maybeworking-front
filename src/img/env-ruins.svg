@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 480" width="80" height="480" shape-rendering="crispEdges">
+  <!-- Stone wall right edge -->
+  <rect x="56" y="0"   width="12" height="480" fill="#4a4a5a"/>
+  <rect x="68" y="0"   width="12" height="480" fill="#3a3a4a"/>
+  <!-- Stone block joints (horizontal lines) -->
+  <rect x="56" y="40"  width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="80"  width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="120" width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="160" width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="200" width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="240" width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="280" width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="320" width="24" height="2"   fill="#2a2a36"/>
+  <rect x="56" y="360" width="24" height="2"   fill="#2a2a36"/>
+  <!-- Vertical joint offset -->
+  <rect x="68" y="20"  width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="60"  width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="100" width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="140" width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="180" width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="220" width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="260" width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="300" width="12" height="2"   fill="#2a2a36"/>
+  <rect x="68" y="340" width="12" height="2"   fill="#2a2a36"/>
+
+  <!-- Broken pillar top (leaning, partially crumbled) -->
+  <rect x="8"  y="0"   width="40" height="8"   fill="#5a5a6a"/>
+  <rect x="8"  y="8"   width="40" height="8"   fill="#5a5a6a"/>
+  <rect x="8"  y="16"  width="40" height="8"   fill="#5a5a6a"/>
+  <!-- Crumble right side -->
+  <rect x="8"  y="24"  width="32" height="8"   fill="#5a5a6a"/>
+  <rect x="8"  y="32"  width="32" height="8"   fill="#5a5a6a"/>
+  <rect x="8"  y="40"  width="24" height="8"   fill="#5a5a6a"/>
+  <rect x="8"  y="48"  width="24" height="8"   fill="#4a4a5a"/>
+  <rect x="8"  y="56"  width="16" height="8"   fill="#4a4a5a"/>
+  <rect x="8"  y="64"  width="16" height="8"   fill="#4a4a5a"/>
+  <!-- Pillar body continues down -->
+  <rect x="8"  y="72"  width="32" height="8"   fill="#5a5a6a"/>
+  <rect x="8"  y="80"  width="32" height="8"   fill="#5a5a6a"/>
+  <rect x="12" y="88"  width="28" height="8"   fill="#5a5a6a"/>
+  <rect x="12" y="96"  width="28" height="8"   fill="#4a4a5a"/>
+  <rect x="12" y="104" width="24" height="8"   fill="#4a4a5a"/>
+  <rect x="16" y="112" width="20" height="8"   fill="#4a4a5a"/>
+  <rect x="16" y="120" width="20" height="8"   fill="#4a4a5a"/>
+
+  <!-- Moss patches on pillar -->
+  <rect x="8"  y="24"  width="8"  height="8"   fill="#4a6650"/>
+  <rect x="20" y="48"  width="8"  height="8"   fill="#9ab8a0"/>
+  <rect x="8"  y="80"  width="8"  height="8"   fill="#4a6650"/>
+  <rect x="28" y="96"  width="8"  height="8"   fill="#9ab8a0"/>
+  <rect x="16" y="112" width="8"  height="8"   fill="#4a6650"/>
+
+  <!-- Gap / break in pillar -->
+  <!-- Lower section offset right (settled) -->
+  <rect x="20" y="152" width="32" height="8"   fill="#4a4a5a"/>
+  <rect x="20" y="160" width="32" height="8"   fill="#5a5a6a"/>
+  <rect x="20" y="168" width="32" height="8"   fill="#5a5a6a"/>
+  <rect x="20" y="176" width="32" height="8"   fill="#5a5a6a"/>
+  <rect x="20" y="184" width="32" height="8"   fill="#4a4a5a"/>
+  <rect x="20" y="192" width="24" height="8"   fill="#4a4a5a"/>
+  <rect x="20" y="200" width="24" height="8"   fill="#4a4a5a"/>
+
+  <!-- Moss on lower section -->
+  <rect x="20" y="160" width="8"  height="8"   fill="#9ab8a0"/>
+  <rect x="40" y="176" width="8"  height="8"   fill="#4a6650"/>
+
+  <!-- Ivy / vine climbing -->
+  <!-- Main vine tendril -->
+  <rect x="4"  y="128" width="4"  height="4"   fill="#4a6650"/>
+  <rect x="4"  y="136" width="4"  height="4"   fill="#4a6650"/>
+  <rect x="4"  y="144" width="8"  height="4"   fill="#4a6650"/>
+  <rect x="8"  y="152" width="4"  height="4"   fill="#4a6650"/>
+  <rect x="8"  y="160" width="4"  height="8"   fill="#5a7a50"/>
+  <rect x="4"  y="168" width="8"  height="4"   fill="#4a6650"/>
+  <rect x="4"  y="176" width="4"  height="8"   fill="#4a6650"/>
+  <rect x="4"  y="188" width="8"  height="4"   fill="#5a7a50"/>
+  <!-- Ivy leaves -->
+  <rect x="0"  y="136" width="4"  height="8"   fill="#9ab8a0"/>
+  <rect x="8"  y="148" width="8"  height="4"   fill="#9ab8a0"/>
+  <rect x="0"  y="164" width="4"  height="8"   fill="#9ab8a0"/>
+  <rect x="8"  y="180" width="8"  height="4"   fill="#9ab8a0"/>
+  <rect x="0"  y="188" width="4"  height="8"   fill="#7a9e8a"/>
+
+  <!-- More ivy lower -->
+  <rect x="4"  y="216" width="4"  height="80"  fill="#4a6650"/>
+  <rect x="0"  y="232" width="4"  height="8"   fill="#9ab8a0"/>
+  <rect x="8"  y="248" width="8"  height="4"   fill="#7a9e8a"/>
+  <rect x="0"  y="264" width="4"  height="8"   fill="#9ab8a0"/>
+  <rect x="8"  y="280" width="8"  height="4"   fill="#9ab8a0"/>
+
+  <!-- Rubble at base -->
+  <rect x="0"  y="336" width="48" height="8"   fill="#3a3a4a"/>
+  <rect x="0"  y="344" width="56" height="8"   fill="#4a4a5a"/>
+  <!-- Rubble chunks -->
+  <rect x="0"  y="336" width="16" height="8"   fill="#5a5a6a"/>
+  <rect x="24" y="336" width="16" height="8"   fill="#5a5a6a"/>
+  <rect x="8"  y="344" width="16" height="8"   fill="#5a5a6a"/>
+  <rect x="36" y="344" width="12" height="8"   fill="#4a4a5a"/>
+  <!-- Moss on rubble -->
+  <rect x="4"  y="336" width="8"  height="4"   fill="#4a6650"/>
+  <rect x="28" y="344" width="8"  height="4"   fill="#9ab8a0"/>
+
+  <!-- Ground / earth -->
+  <rect x="0"  y="352" width="80" height="8"   fill="#2a2a36"/>
+  <rect x="0"  y="360" width="80" height="8"   fill="#24242e"/>
+  <rect x="0"  y="368" width="80" height="8"   fill="#1e1e26"/>
+  <rect x="0"  y="376" width="80" height="8"   fill="#1e1e26"/>
+  <rect x="0"  y="384" width="80" height="8"   fill="#1a1a22"/>
+  <rect x="0"  y="392" width="80" height="96"  fill="#131318"/>
+</svg>

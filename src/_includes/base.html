@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ title }} — maybeworking.fyi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="biome-{{ biome | default: 'toxic' }}">
+  <div class="scanlines"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-title">maybeworking.fyi</a>
+      <nav class="site-nav">
+        <a href="/">home</a>
+        <a href="/about/">about</a>
+        <a href="/now/">now</a>
+<a href="https://blog.maybeworking.fyi" target="_blank">research ↗</a>
+      </nav>
+    </div>
+    <div class="spore-divider"></div>
+  </header>
+
+  <main class="site-main">
+    <div class="biome-art" aria-hidden="true"></div>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="spore-divider"></div>
+    <p class="footer-text">
+      maybeworking.fyi · no trackers · no cookies ·
+      <a href="https://indieweb.org" target="_blank">indieweb</a>
+    </p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 80" width="96" height="80" shape-rendering="crispEdges">
+  <!-- Grass blades row 0 (tips) -->
+  <rect x="8"  y="0"  width="8" height="8" fill="#c8dba0"/>
+  <rect x="40" y="0"  width="8" height="8" fill="#c8dba0"/>
+  <rect x="64" y="0"  width="8" height="8" fill="#c8dba0"/>
+  <!-- Grass blades row 1 -->
+  <rect x="0"  y="8"  width="24" height="8" fill="#b5c9a1"/>
+  <rect x="32" y="8"  width="16" height="8" fill="#b5c9a1"/>
+  <rect x="56" y="8"  width="24" height="8" fill="#b5c9a1"/>
+  <!-- Grass mid rows 2-3 -->
+  <rect x="0"  y="16" width="96" height="8" fill="#b5c9a1"/>
+  <rect x="0"  y="24" width="96" height="8" fill="#a8c97a"/>
+  <!-- Grass base row 4 -->
+  <rect x="0"  y="32" width="96" height="8" fill="#5a7a3a"/>
+  <!-- Small flower dots -->
+  <rect x="16" y="16" width="8" height="8" fill="#d4b86a"/>
+  <rect x="72" y="8"  width="8" height="8" fill="#d4b86a"/>
+  <rect x="48" y="24" width="8" height="8" fill="#c8dba0"/>
+  <!-- Earth rows 5-7 -->
+  <rect x="0"  y="40" width="96" height="8" fill="#2e3f26"/>
+  <rect x="0"  y="48" width="96" height="8" fill="#24301e"/>
+  <!-- Root lines -->
+  <rect x="8"  y="48" width="8"  height="8" fill="#1e2b18"/>
+  <rect x="40" y="48" width="8"  height="8" fill="#1e2b18"/>
+  <rect x="72" y="48" width="8"  height="8" fill="#1e2b18"/>
+  <rect x="8"  y="56" width="8"  height="8" fill="#1e2b18"/>
+  <rect x="40" y="56" width="8"  height="8" fill="#1e2b18"/>
+  <rect x="72" y="56" width="8"  height="8" fill="#1e2b18"/>
+  <rect x="0"  y="56" width="96" height="8" fill="#1e2b18"/>
+  <rect x="0"  y="64" width="96" height="8" fill="#141a10"/>
+  <rect x="0"  y="72" width="96" height="8" fill="#141a10"/>
+</svg>

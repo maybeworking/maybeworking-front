@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 480" width="80" height="480" shape-rendering="crispEdges">
+  <!-- Cave wall right edge -->
+  <rect x="64" y="0"   width="8"  height="480" fill="#2d2b3d"/>
+  <rect x="72" y="0"   width="8"  height="480" fill="#3a3650"/>
+
+  <!-- Stalactite 1 (wider, center-left) -->
+  <rect x="16" y="0"   width="24" height="16"  fill="#2d2b3d"/>
+  <rect x="20" y="16"  width="16" height="16"  fill="#2d2b3d"/>
+  <rect x="24" y="32"  width="8"  height="16"  fill="#2d2b3d"/>
+  <rect x="24" y="48"  width="8"  height="8"   fill="#7ecac3"/>
+
+  <!-- Stalactite 2 (small, far left) -->
+  <rect x="0"  y="0"   width="16" height="16"  fill="#2d2b3d"/>
+  <rect x="0"  y="16"  width="8"  height="8"   fill="#2d2b3d"/>
+  <rect x="0"  y="24"  width="8"  height="8"   fill="#7ecac3"/>
+
+  <!-- Stalactite 3 (narrow, mid) -->
+  <rect x="44" y="0"   width="8"  height="24"  fill="#2d2b3d"/>
+  <rect x="44" y="24"  width="8"  height="8"   fill="#9b7fa6"/>
+
+  <!-- Spore tendrils / hanging threads -->
+  <rect x="8"  y="56"  width="4"  height="32"  fill="#3a3650"/>
+  <rect x="36" y="64"  width="4"  height="24"  fill="#2d2b3d"/>
+  <rect x="52" y="80"  width="4"  height="16"  fill="#3a3650"/>
+
+  <!-- Bioluminescent glow dots scattered -->
+  <rect x="4"  y="104" width="6"  height="6"   fill="#7ecac3" opacity="0.7"/>
+  <rect x="32" y="80"  width="4"  height="4"   fill="#9b7fa6" opacity="0.6"/>
+  <rect x="48" y="136" width="6"  height="6"   fill="#7ecac3" opacity="0.5"/>
+  <rect x="12" y="168" width="4"  height="4"   fill="#9b7fa6" opacity="0.5"/>
+  <rect x="20" y="208" width="6"  height="6"   fill="#7ecac3" opacity="0.6"/>
+  <rect x="40" y="192" width="4"  height="4"   fill="#9b7fa6" opacity="0.4"/>
+  <rect x="4"  y="248" width="4"  height="4"   fill="#7ecac3" opacity="0.5"/>
+  <rect x="52" y="264" width="6"  height="6"   fill="#9b7fa6" opacity="0.5"/>
+
+  <!-- Spore cluster mid -->
+  <rect x="8"  y="232" width="8"  height="8"   fill="#9b7fa6" opacity="0.3"/>
+  <rect x="16" y="240" width="8"  height="8"   fill="#9b7fa6" opacity="0.3"/>
+  <rect x="8"  y="240" width="8"  height="8"   fill="#7ecac3" opacity="0.2"/>
+
+  <!-- Large mushroom cap -->
+  <rect x="0"  y="304" width="48" height="8"   fill="#9b7fa6"/>
+  <rect x="0"  y="312" width="56" height="8"   fill="#9b7fa6"/>
+  <rect x="0"  y="320" width="56" height="8"   fill="#9b7fa6"/>
+  <!-- Spots -->
+  <rect x="8"  y="312" width="8"  height="8"   fill="#7ecac3"/>
+  <rect x="36" y="312" width="8"  height="8"   fill="#7ecac3"/>
+  <rect x="20" y="320" width="8"  height="8"   fill="#7ecac3"/>
+  <!-- Underside -->
+  <rect x="8"  y="328" width="40" height="8"   fill="#7a6082"/>
+  <!-- Glow under cap -->
+  <rect x="8"  y="328" width="40" height="4"   fill="#7ecac3" opacity="0.15"/>
+
+  <!-- Large mushroom stem -->
+  <rect x="20" y="336" width="16" height="8"   fill="#c8b89a"/>
+  <rect x="20" y="344" width="16" height="8"   fill="#c8b89a"/>
+  <rect x="16" y="352" width="24" height="8"   fill="#a89a7a"/>
+
+  <!-- Small mushroom beside it -->
+  <rect x="44" y="344" width="16" height="8"   fill="#9b7fa6"/>
+  <rect x="40" y="352" width="24" height="8"   fill="#9b7fa6"/>
+  <rect x="40" y="360" width="24" height="8"   fill="#7a6082"/>
+  <rect x="48" y="368" width="8"  height="8"   fill="#c8b89a"/>
+  <rect x="48" y="376" width="8"  height="8"   fill="#c8b89a"/>
+
+  <!-- Ground / cave floor -->
+  <rect x="0"  y="384" width="80" height="8"   fill="#2d2b3d"/>
+  <rect x="0"  y="392" width="80" height="8"   fill="#2d2b3d"/>
+  <rect x="0"  y="400" width="80" height="8"   fill="#1e1c2e"/>
+  <rect x="0"  y="408" width="80" height="8"   fill="#1e1c2e"/>
+  <rect x="0"  y="416" width="80" height="8"   fill="#1a1a2e"/>
+  <rect x="0"  y="424" width="80" height="8"   fill="#1a1a2e"/>
+  <rect x="0"  y="432" width="80" height="8"   fill="#1a1a2e"/>
+  <rect x="0"  y="440" width="80" height="8"   fill="#1a1a2e"/>
+  <rect x="0"  y="448" width="80" height="8"   fill="#1a1a2e"/>
+  <rect x="0"  y="456" width="80" height="8"   fill="#1a1a2e"/>
+  <rect x="0"  y="464" width="80" height="8"   fill="#1a1a2e"/>
+  <rect x="0"  y="472" width="80" height="8"   fill="#1a1a2e"/>
+
+  <!-- Ground glow pools -->
+  <rect x="4"  y="384" width="16" height="4"   fill="#7ecac3" opacity="0.2"/>
+  <rect x="28" y="392" width="12" height="4"   fill="#9b7fa6" opacity="0.2"/>
+</svg>
